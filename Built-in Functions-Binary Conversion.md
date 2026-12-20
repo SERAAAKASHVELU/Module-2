@@ -13,5 +13,8 @@ To write a Python program to convert the number **16** into its **binary represe
 Add Code Here
 
 ## Output
+```
+0b10000
+```
 
 ## Result
